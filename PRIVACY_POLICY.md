@@ -1,6 +1,6 @@
 # Chính sách Bảo mật / Privacy Policy
 
-**Ngày có hiệu lực / Effective date:** 26 tháng 12, 2026 / December 26, 2026
+**Ngày có hiệu lực / Effective date:** 27 tháng 12, 2026 / December 27, 2026
 
 ---
 
@@ -122,7 +122,7 @@ The App also uses Google services for sign-in, fonts and the Google Play review 
 **On your phone:** uninstall the App, or choose "Clear data" in Android settings. This does not delete synced data or Google's backup copy.
 
 **In the cloud:** we keep data until it is deleted in one of these ways.
-- **Deleting your account:** follow the steps at [lynnode.com/evelyn/delete-account](https://lynnode.com/evelyn/delete-account/), or email **anthony.vqnguyen@gmail.com** from the address you signed in with. We delete your account and confirm within 30 days of your request. If you are the only person in your family, all its synced records and photos are deleted too. If your family has other members, the shared records and photos stay with them, including ones you added; tell us in your email if you want something removed, and we will discuss it with you. We keep our emails about the request to show it was handled.
+- **Deleting your account:** in the App (version 1.5.2 or later), open Share with Family and choose Delete Account. Your account is deleted straight away. You can also follow the steps at [lynnode.com/evelyn/delete-account](https://lynnode.com/evelyn/delete-account/), or email **anthony.vqnguyen@gmail.com** from the address you signed in with; we then delete your account and confirm within 30 days of your request. If you are the only person in your family, all its synced records and photos are deleted too. If your family has other members, the shared records and photos stay with them, including ones you added; if you want something removed, email us before you delete your account, and we will discuss it with you. If you ask by email, we keep our emails about the request to show it was handled.
 - **Deleting an item in the App** hides it on your family's devices, but it may remain in the database until you ask us to delete it.
 - **Leaving a family:** shared records stay with the remaining members. If you are the last member, the family's records are deleted; photo files may remain until you ask us to delete them.
 - **Signing out** only stops syncing. It does not delete data.
